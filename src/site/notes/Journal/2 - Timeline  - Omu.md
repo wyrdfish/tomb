@@ -459,4 +459,25 @@ don the mask or be seen.
 speak no truth to the doomed child.
 the keys turn on the inside child.
 
+we found an entrance with 8 cube holes. 
+to the right we found a series of 8 shrines that lit when a cube passed by them.
+we deduced that there should be a 9th shrine and found secret door to the other. when all were lit Dom noticed a neckalce hanging on the 9th shrine.
+
+he put it on and it drew him past the statue to the undergrowth where we found the true entrance with 9 cubes.
+
+I placed the cubes and something bad happened so i teleported out.
+
+there was a trapped corridor shooting poison darts.
+
+then we saw a face with a dark mouth on the wall.
+
+there was a door to a room on the left with a 'glass' doors.
+
+there was a sewer grate on the floor.
+
+to the right was a balcony and stairs over a room with statues and a figure moved away.
+
+Menes put his hand in the mouth and a shadowy devil appeared and attacked.
+
+There was a bag of gems in the mouth.
 
